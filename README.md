@@ -16,16 +16,37 @@ Clique abaixo para baixar a versão mais recente do instalador oficial para Wind
 
 ---
 
+## Capturas de Tela — Temas do Sistema
+
+O **Ger Estoque** oferece 3 estilos visuais (todos compatíveis com modo **Claro**, **Escuro** e **Sistema**, ajuste de contraste e modo de movimento reduzido):
+
+### Ger Estoque (Padrão)
+Visual clássico limpo, equilibrado para o balcão do dia a dia (com preto AMOLED opcional em 120% de contraste).
+
+![Ger Estoque — Tema Padrão](./assets/tema-padrao.png)
+
+### Tema Vaca (Preto AMOLED / Branco)
+Fundo preto AMOLED puro no modo escuro (e branco limpo no claro) com manchas orgânicas minimalistas na barra lateral e sininho suave ao finalizar vendas.
+
+![Ger Estoque — Tema Vaca](./assets/tema-vaca.png)
+
+### Tema Cachorro (Collie)
+Paleta aconchegante em tons caramelo dourado, creme e marrom escuro, com acabamento minimalista e guizo alegre ao finalizar vendas.
+
+![Ger Estoque — Tema Cachorro](./assets/tema-cachorro.png)
+
+---
+
 ## Principais Recursos
 
 ### Frente de Caixa (PDV) Ágil
 - **Modo Venda (`F11`):** tela limpa focada no balcão, com atalhos de teclado visíveis no rodapé (`F2` buscar, `F4` cliente/fiado, `F11` tela cheia, `F12` finalizar venda).
-- **Leitor de código de barras USB:** funciona direto, sem instalação complicada, e suporta multiplicador rápido (ex.: `3*` + código).
+- **Leitor de código de barras USB:** funciona direto, sem instalação complicada, e suporta multiplicador rápido (ex.: `6*` + código).
 - **Atalhos de Giro Rápido:** venda produtos sem código de barras (pão, gelo, bolacha caseira) em 1 clique.
 - **Formas de pagamento:** Dinheiro (com cálculo automático de troco), PIX, Cartão e Fiado.
 
 ### Estoque e Compras
-- **Cadastro completo:** foto opcional do produto, categoria colorida, preço de custo, venda, estoque mínimo e controle de validade.
+- **Cadastro completo:** foto opcional do produto, categoria colorida com troca em 1 clique na tabela, preço de custo, venda, estoque mínimo e controle de validade.
 - **Importação de NF-e (XML):** dê entrada em notas de fornecedores automaticamente, com conversão de embalagens, categoria, foto e contas a pagar.
 - **Combos e Kits:** crie combos com baixa automática dos itens da receita.
 - **Etiquetas:** imprima etiquetas de prateleira e código de barras diretamente em papel branco.
@@ -36,10 +57,10 @@ Clique abaixo para baixar a versão mais recente do instalador oficial para Wind
 - **Contas a Pagar e Relatórios:** acompanhe entradas, saídas, lucro e vencimentos em um só lugar.
 - **Módulo Delivery (opcional):** ative ou oculte nas configurações conforme o seu negócio.
 
-### Personalização e Conforto Visual
-- **100% Offline:** seus dados ficam salvos localmente no seu computador, sem depender de internet para vender.
-- **Backup automático:** cópias locais de segurança para proteger os dados da sua loja.
-- **Temas e Sons:** escolha entre os estilos **Ger Estoque**, **Vaca** e **Cachorro**, nos modos **Claro**, **Escuro** ou **Sistema**, com ajuste de contraste, modo de movimento reduzido e sons suaves ao finalizar vendas.
+### Privacidade, Termos de Uso e LGPD
+- **100% Offline e sem telemetria:** seus dados de vendas, estoque, clientes e financeiro ficam armazenados exclusivamente no seu computador.
+- **Transparência desde o primeiro acesso:** Termos de Uso (EULA) e Política de Privacidade (LGPD) embutidos para leitura offline no primeiro acesso e disponíveis a qualquer momento em **Configurações → Licença → Documentos legais**.
+- **Backup automático local:** cópias diárias automáticas no computador para proteger os dados da sua loja.
 
 ---
 
@@ -56,7 +77,7 @@ Clique abaixo para baixar a versão mais recente do instalador oficial para Wind
 
 1. Acesse a aba **[Releases](../../releases/latest)** e baixe o arquivo **`Ger Estoque_0.1.0_x64-setup.exe`**.
 2. Execute o instalador e siga as instruções na tela.
-3. Abra o **Ger Estoque** e conclua a configuração inicial da sua loja em menos de 1 minuto.
+3. Abra o **Ger Estoque**, leia e aceite os Termos de Uso e Política de Privacidade e conclua a configuração inicial da sua loja em menos de 1 minuto.
 
 ---
 
