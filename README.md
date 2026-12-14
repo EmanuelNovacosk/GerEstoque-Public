@@ -1,18 +1,33 @@
 # Ger Estoque
 
-**Sistema completo de Frente de Caixa (PDV) e Controle de Estoque para Windows — 100% offline, rápido e feito para o balcão do dia a dia.**
+**Sistema completo de Frente de Caixa (PDV) e Controle de Estoque para Windows e Linux — 100% offline, rápido e feito para o balcão do dia a dia.**
 
 Projetado para mercadinhos, padarias, adegas, conveniências, distribuidoras e pequenos comércios que precisam de agilidade na hora da venda, mesmo sem internet e em computadores simples.
 
 ---
 
-## Baixar Instalador (Windows)
+## Baixar Instalador (`v0.1.1`)
 
-Clique abaixo para baixar a versão mais recente do instalador oficial para Windows (64 bits):
+Clique abaixo para baixar a versão mais recente do instalador oficial na aba **Releases**:
 
-**[Baixar Ger Estoque v0.1.0 (Windows x64)](../../releases/latest)**
+**[Baixar Ger Estoque v0.1.1 (Windows x64 e Linux 64 bits)](../../releases/latest)**
 
-> **Arquivo oficial:** `Ger Estoque_0.1.0_x64-setup.exe`
+- **Windows 10/11 (64 bits):** `Ger Estoque_0.1.1_x64-setup.exe` — [Guia Windows](./docs/SETUP-WINDOWS.md)
+- **Linux 64 bits (Lubuntu, Ubuntu, Xubuntu, Linux Mint):** `Ger-Estoque_0.1.1_amd64.deb` ou `.AppImage` — [Guia Linux / Lubuntu](./docs/SETUP-LINUX-LUBUNTU.md)
+- **App Mobile (Wi-Fi Local Offline):** funciona direto pelo navegador do celular na rede local ou via APK Android — [Guia Conectar Celular Offline](./docs/CONECTAR-CELULAR-OFFLINE.md)
+- **Verificação de integridade:** confira `SHA256SUMS.txt` nos anexos da Release — [Segurança e Privacidade](./docs/SEGURANCA-E-PRIVACIDADE.md)
+
+> **Controle gerencial interno:** esta versão `0.1.1` não emite NFC-e/cupom fiscal e não substitui obrigações fiscais.
+
+---
+
+## Como o App Mobile funciona sendo 100% Offline
+
+`PC da Loja  <── Wi-Fi local (roteador) ──>  Celular`
+
+- **Sem internet e sem nuvem:** funciona usando apenas o roteador Wi-Fi da loja; seus dados nunca saem do computador.
+- **Desativado por padrão:** só liga quando o dono autoriza com o **PIN do Proprietário**.
+- **Pareamento seguro:** QR Code temporário de uso único (expira em 2 minutos) + perfis (`Leitor`, `Operador`, `Dono`) + botão **Revogar acesso** em 1 clique com registro na Auditoria.
 
 ---
 
@@ -66,8 +81,8 @@ Paleta aconchegante em tons caramelo dourado, creme e marrom escuro, com acabame
 
 ## Requisitos Mínimos
 
-- **Sistema Operacional:** Windows 10 ou Windows 11 (64 bits)
-- **Memória RAM:** 2 GB ou superior
+- **Sistema Operacional:** Windows 10/11 (64 bits) ou Linux 64 bits (Lubuntu, Ubuntu, Xubuntu e Linux Mint)
+- **Memória RAM:** 2 GB ou superior *(recomenda-se validar o desempenho na própria máquina durante os 30 dias grátis)*
 - **Espaço em disco:** ~100 MB livres
 - **Internet:** não necessária para o funcionamento diário
 
@@ -75,8 +90,8 @@ Paleta aconchegante em tons caramelo dourado, creme e marrom escuro, com acabame
 
 ## Como Instalar
 
-1. Acesse a aba **[Releases](../../releases/latest)** e baixe o arquivo **`Ger Estoque_0.1.0_x64-setup.exe`**.
-2. Execute o instalador e siga as instruções na tela.
+1. Acesse a aba **[Releases](../../releases/latest)** e baixe o instalador para o seu sistema (`Ger Estoque_0.1.1_x64-setup.exe` no Windows ou `.deb` / `.AppImage` no Linux).
+2. Execute o instalador e siga as instruções na tela (veja [SETUP-WINDOWS.md](./docs/SETUP-WINDOWS.md) ou [SETUP-LINUX-LUBUNTU.md](./docs/SETUP-LINUX-LUBUNTU.md)).
 3. Abra o **Ger Estoque**, leia e aceite os Termos de Uso e Política de Privacidade e conclua a configuração inicial da sua loja em menos de 1 minuto.
 
 ---

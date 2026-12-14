@@ -1,0 +1,45 @@
+# ==============================================================================
+# Ger Estoque — Repositório Público de Setup e Releases
+# .gitignore rígido para impedir vazamento de código-fonte, chaves ou dados
+# ==============================================================================
+
+# Bancos de dados locais (SQLite)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+
+# Variáveis de ambiente, segredos e certificados
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Scripts ou ferramentas de licenciamento / chaves
+gerar-chave*
+*gerar-chave*
+*license-gen*
+
+# Código-fonte comercial e artefatos de build
+src-tauri/
+src/
+node_modules/
+target/
+dist/
+build/
+
+# Arquivos temporários de sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+.vscode/
+.idea/
