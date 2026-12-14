@@ -14,10 +14,12 @@ Clique abaixo para baixar a versão mais recente do instalador oficial na aba **
 
 - **Windows 10/11 (64 bits):** `Ger Estoque_0.1.1_x64-setup.exe` — [Guia Windows](./docs/SETUP-WINDOWS.md)
 - **Linux 64 bits (Lubuntu, Ubuntu, Xubuntu, Linux Mint):** `Ger-Estoque_0.1.1_amd64.deb` ou `.AppImage` — [Guia Linux / Lubuntu](./docs/SETUP-LINUX-LUBUNTU.md)
-- **App Mobile (Wi-Fi Local Offline):** funciona direto pelo navegador do celular na rede local ou via APK Android — [Guia Conectar Celular Offline](./docs/CONECTAR-CELULAR-OFFLINE.md)
+- **App Mobile (`v0.1.0`, Wi-Fi Local Offline):** `Ger-Estoque-Mobile_0.1.0_android6+.apk` (Android 6.0+) ou via Safari no iPhone/iPad — [Repositório Ger Estoque Mobile](https://github.com/EmanuelNovacosk/GerEstoque-Mobile) · [Guia Conectar Celular Offline](./docs/CONECTAR-CELULAR-OFFLINE.md)
 - **Verificação de integridade:** confira `SHA256SUMS.txt` nos anexos da Release — [Segurança e Privacidade](./docs/SEGURANCA-E-PRIVACIDADE.md)
 
-> **Controle gerencial interno:** esta versão `0.1.1` não emite NFC-e/cupom fiscal e não substitui obrigações fiscais.
+> **Transparência comercial e escopo (`v0.1.1`):**
+> - **Controle gerencial interno:** esta versão `0.1.1` **não emite NFC-e/cupom fiscal** e não substitui obrigações fiscais.
+> - **Teste e licenciamento:** 30 dias grátis para avaliar na própria máquina (sem pedir cartão), por chave vinculada ao computador. Após o período de teste, a licença é contratada diretamente pelo suporte oficial com **7 dias de garantia de devolução**. Os Termos de Uso (EULA) e a Política de Privacidade (LGPD) completos ficam embutidos no aplicativo desde a primeira tela.
 
 ---
 
